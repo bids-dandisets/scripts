@@ -1,0 +1,4 @@
+# What scripts/make_capsule.py needs, and what runs the capsule it describes: generic-stamped-capsule,
+# with DataLad, datalad-container, datalad-fuse, git-annex and duct. Pinned to a commit until it is
+# released. The host also needs Apptainer and FUSE (its scripts/setup_host.sh installs them on Ubuntu).
+generic-stamped-capsule @ git+https://github.com/CodyCBakerPhD/generic-stamped-capsule@b29e664d11c46f7203ce4f290a1393d98f6bdc2a
